@@ -6,7 +6,7 @@ subtitle: Academic, Software Engineer, Tech Enthusiast
 
 profile:
   align: right
-  image: profile.jpeg
+  image: IMG_5380.jpeg
   image_circular: true # crops the image to make it circular
   more_info: >
 
